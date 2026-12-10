@@ -5,7 +5,8 @@ A cloud-based file redundancy detection and storage optimization system built us
 ## 🚀 Live Demo
 
 **Live Application:** http://65.0.206.200:8501/#data-redundancy-removal-system
-![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/4b4646876b77617ae71f91d1af81711792a33ef2/project%20screnshot/Screenshot%202026-12-10%20145915.png)
+
+
 
 ## 📌 Project Overview
 
@@ -57,7 +58,7 @@ The application follows a simple cloud-based architecture.
 
 ### Architecture Diagram
 
-![Project Architecture](images/architecture.png)
+![Project Architecture](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/f740d9b29d341cf717ad1cc0c866bcc25beed12a/project%20screnshot/AWS%20Data%20Redundancy%20Removal%20Architecture.png)
 
 *Add your complete AWS architecture diagram here.*
 
@@ -65,27 +66,39 @@ The application follows a simple cloud-based architecture.
 
 ### 1. Application Dashboard
 
-![Dashboard](images/dashboard.png)
+![Dashboard](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/4b4646876b77617ae71f91d1af81711792a33ef2/project%20screnshot/Screenshot%202026-12-10%20145915.png)
 
 ### 2. File Upload Interface
 
-![File Upload](images/file-upload.png)
+![File Upload](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/f740d9b29d341cf717ad1cc0c866bcc25beed12a/project%20screnshot/scanning.png)
+
+![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/upload-se-uniq.png)
 
 ### 3. Duplicate Detection Results
 
-![Duplicate Detection](images/duplicate-detection.png)
+![Duplicate Detection](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/f740d9b29d341cf717ad1cc0c866bcc25beed12a/project%20screnshot/dupli-data.png)
 
 ### 4. Unique Files Results
 
-![Unique Files](images/unique-files.png)
+![Unique Files](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/f740d9b29d341cf717ad1cc0c866bcc25beed12a/project%20screnshot/scanning.png)
 
 ### 5. AWS S3 Bucket
 
-![AWS S3 Storage](images/s3-storage.png)
+![AWS S3 Storage](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/Screenshot%202026-12-10%20150724.png)
 
+
+
+![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/s3-uploads.png)
 ### 6. AWS EC2 Deployment
 
-![EC2 Deployment](images/ec2-deployment.png)
+![EC2 Deployment](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/ec2-launch.png)
+
+![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/ec2-network.png)
+
+![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/ec2-connect.png)
+
+
+
 
 > Note: Replace the image paths with your actual screenshots.
 
@@ -168,14 +181,10 @@ S3_BUCKET_NAME=codealpha-data-redundancy-rajjan-2026
 
 ```bash
 streamlit run src/main.py
+
+![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/cmd%20(4).png)
 ```
-
-Open the application at:
-
-```text
-http://localhost:8501
-```
-
+![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/cmd%20(5).png)
 ## 🔐 Security Considerations
 
 - AWS access is managed through IAM permissions.
@@ -186,6 +195,8 @@ http://localhost:8501
 
 ## 🔍 Duplicate Detection Logic
 
+![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/7e3d8cfd8fecdb13eb3be24d0e34a1d5ed1fd3de/project%20screnshot/dupli-data.png)
+
 The system uses the SHA-256 cryptographic hashing algorithm.
 
 Each uploaded file is read in binary chunks and its hash is calculated.
@@ -195,6 +206,7 @@ Files with identical SHA-256 hashes are identified as duplicate files.
 This approach detects content-identical files even when their filenames are different.
 
 **Important:** The application identifies duplicates but does not automatically delete original or duplicate files.
+
 
 ## 🎯 Project Objectives
 
