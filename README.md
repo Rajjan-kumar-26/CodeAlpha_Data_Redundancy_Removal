@@ -5,6 +5,7 @@ A cloud-based file redundancy detection and storage optimization system built us
 ## 🚀 Live Demo
 
 **Live Application:** http://65.0.206.200:8501/#data-redundancy-removal-system
+![](https://github.com/Rajjan-kumar-26/CodeAlpha_Data_Redundancy_Removal/blob/4b4646876b77617ae71f91d1af81711792a33ef2/project%20screnshot/Screenshot%202026-12-10%20145915.png)
 
 ## 📌 Project Overview
 
